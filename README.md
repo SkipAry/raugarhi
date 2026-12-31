@@ -1,6 +1,6 @@
 # Rau Garhi
 
-Marathi-led heritage restaurant website in `dist`, using the owner-selected Neyam maroon/parchment palette. Rau Garhi Display v0.2 is used for Marathi and English text throughout the site. The regular face is served locally as WOFF2, with its SIL Open Font License in the assets directory. Buildless HTML, CSS and JavaScript.
+Marathi-led heritage restaurant website in `dist`, using the owner-selected Neyam maroon/parchment palette. Google Sans is used for English, and Rau Garhi Display v0.2 is used for Marathi. Both are served locally as WOFF2. The assets directory includes the SIL Open Font License for Rau Garhi Display. Buildless HTML, CSS and JavaScript.
 
 ## Preview
 
