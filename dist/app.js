@@ -82,11 +82,16 @@ async function startFilm() {
   if (!video.hasAttribute('src')) {
     video.src = portraitHero.matches ? video.dataset.portraitSrc : video.dataset.src;
   }
+  if (video.ended) video.currentTime = 0;
   try { await video.play(); } catch { /* Keep the poster visible when autoplay is unavailable. */ }
 }
 // Data-saver and 2G visitors keep the poster; the film never downloads for them.
 const saveData = Boolean(navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType)));
 const filmAllowed = () => !reducedMotion.matches && !saveData;
+// WebKit can rewind a native loop and leave it paused. Restart playback explicitly.
+video.addEventListener('ended', () => {
+  if (!document.hidden && filmAllowed()) startFilm();
+});
 reducedMotion.addEventListener('change', event => {
   if (event.matches) video.pause(); else if (!document.hidden && filmAllowed()) startFilm();
 });
