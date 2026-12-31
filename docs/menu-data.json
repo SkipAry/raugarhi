@@ -28,7 +28,7 @@
           "marathi": "ऑनियन उत्तप्पा"
         }
       ],
-      "servingHours": "8–11 a.m. and 4–7 p.m."
+      "servingHours": "सकाळी ८ ते ११ आणि दुपारी ४ ते संध्याकाळी ७"
     },
     {
       "id": "sandwiches",
@@ -57,7 +57,7 @@
           "marathi": "राऊ स्पेशल सँडविच"
         }
       ],
-      "servingHours": "8–11 a.m. and 4–7 p.m."
+      "servingHours": "सकाळी ८ ते ११ आणि दुपारी ४ ते संध्याकाळी ७"
     },
     {
       "id": "hot-beverages",
@@ -90,7 +90,7 @@
           "marathi": "कॉफी"
         }
       ],
-      "servingHours": "8 a.m.–11 p.m."
+      "servingHours": "सकाळी ८ ते रात्री ११"
     },
     {
       "id": "cold-beverages",
@@ -127,7 +127,7 @@
           "marathi": "गरम दूध"
         }
       ],
-      "servingHours": "8 a.m.–11 p.m."
+      "servingHours": "सकाळी ८ ते रात्री ११"
     },
     {
       "id": "thalis",
@@ -138,35 +138,35 @@
         {
           "name": "Rau Special Thali",
           "marathi": "राऊ स्पेशल थाळी",
-          "description": "Stuffed brinjal, akkha masoor, dry vegetable preparation, masala bhaat, kadhi, koshimbir, papad, 2 chapatis or 2 bhakris, shevayanchi kheer."
+          "description": "भरलेली वांगी, अख्खा मसूर, सुकी भाजी, मसाला भात, कढी, कोशिंबीर, पापड, २ चपात्या किंवा २ भाकऱ्या आणि शेवयांची खीर."
         },
         {
           "name": "Pithla Bhakri Thali",
           "marathi": "पिठलं भाकरी थाळी",
-          "description": "Pithla, kadhi, papad, Indrayani rice, 2 bhakris."
+          "description": "पिठलं, कढी, पापड, इंद्रायणी भात आणि २ भाकऱ्या."
         },
         {
           "name": "Ghut Bhakri Thali",
           "marathi": "घुटं भाकरी थाळी",
-          "description": "Udid ghut, kadhi, papad, Indrayani rice, 2 bhakris."
+          "description": "उडीद डाळीचं घुटं, कढी, पापड, इंद्रायणी भात आणि २ भाकऱ्या."
         },
         {
           "name": "Puran Poli Thali",
           "marathi": "पुरणपोळी थाळी",
-          "description": "2 puran polis, katachi amti, alani amti, milk, kurdai, potato bhaji, papad, Indrayani rice."
+          "description": "२ पुरणपोळ्या, कटाची आमटी, आळणी आमटी, दूध, कुरडई, बटाट्याची भाजी, पापड आणि इंद्रायणी भात."
         },
         {
           "name": "Aamras Thali",
           "marathi": "आमरस थाळी",
-          "description": "Aamras bowl, katachi amti, potato bhaji, Indrayani rice, papad, 3 chapatis."
+          "description": "एक वाटी आमरस, कटाची आमटी, बटाट्याची भाजी, इंद्रायणी भात, पापड आणि ३ चपात्या."
         },
         {
           "name": "Rau Special Punjabi Thali",
           "marathi": "राऊ स्पेशल पंजाबी थाळी",
-          "description": "2 butter rotis, kaju paneer masala, dal tadka, veg Kolhapuri, jeera rice, basundi, buttermilk."
+          "description": "२ बटर रोट्या, काजू पनीर मसाला, डाळ तडका, व्हेज कोल्हापुरी, जिरा राईस, बासुंदी आणि ताक."
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "jain-breakfast",
@@ -303,7 +303,7 @@
           "marathi": "पनीर टिक्का पिझ्झा"
         }
       ],
-      "servingHours": "8–11 a.m. and 4–7 p.m."
+      "servingHours": "सकाळी ८ ते ११ आणि दुपारी ४ ते संध्याकाळी ७"
     },
     {
       "id": "pasta",
@@ -324,7 +324,7 @@
           "marathi": "पिंक सॉस पास्ता"
         }
       ],
-      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
+      "servingHours": "सकाळी ११ ते दुपारी ४ आणि संध्याकाळी ७ ते रात्री ११"
     },
     {
       "id": "breads",
@@ -385,7 +385,7 @@
           "marathi": "तांदळाची भाकरी"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "regional-vegetables",
@@ -478,7 +478,7 @@
           "marathi": "शेवगा हंडी"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "chinese",
@@ -515,7 +515,7 @@
           "marathi": "व्हेज मंच्युरिन ग्रेव्ही"
         }
       ],
-      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
+      "servingHours": "सकाळी ११ ते दुपारी ४ आणि संध्याकाळी ७ ते रात्री ११"
     },
     {
       "id": "sizzlers",
@@ -532,7 +532,7 @@
           "marathi": "स्लो बोट ऑफ चायना"
         }
       ],
-      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
+      "servingHours": "सकाळी ११ ते दुपारी ४ आणि संध्याकाळी ७ ते रात्री ११"
     },
     {
       "id": "rice",
@@ -577,7 +577,7 @@
           "marathi": "वरण भात"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "dal",
@@ -602,7 +602,7 @@
           "marathi": "डाळ मखनी"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "soups",
@@ -623,7 +623,7 @@
           "marathi": "शेवगा सुप"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "starters",
@@ -677,7 +677,7 @@
           "marathi": "व्हेज मंच्युरीजेन ड्राय"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "punjabi",
@@ -746,7 +746,7 @@
           "marathi": "लसूणी पालक पनीर"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "maharashtrian-snacks",
@@ -761,7 +761,7 @@
         {
           "name": "Misal Pav",
           "marathi": "मिसळ पाव",
-          "description": "Also available Jain."
+          "description": "जैन प्रकारातही उपलब्ध."
         },
         {
           "name": "Jhatka Misal",
@@ -774,17 +774,17 @@
         {
           "name": "Fasting Misal",
           "marathi": "उपवासाची मिसळ",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Thalipeeth",
           "marathi": "थालीपीठ",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Butter Thalipeeth",
           "marathi": "बटर थालीपीठ",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Ghavan",
@@ -805,12 +805,12 @@
         {
           "name": "Puran Poli",
           "marathi": "पुरण पोळी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Khawa Poli",
           "marathi": "खवा पोळी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Kat Vada",
@@ -819,25 +819,25 @@
         {
           "name": "Pav Bhaji",
           "marathi": "पावभाजी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Cheese Pav Bhaji",
           "marathi": "चीज पावभाजी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Alu Vadi",
           "marathi": "आळू वडी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         },
         {
           "name": "Kothimbir Vadi",
           "marathi": "कोथिंबीर वडी",
-          "description": "Available all day."
+          "description": "दिवसभर उपलब्ध."
         }
       ],
-      "servingHours": "8–11 a.m. and 4–7 p.m."
+      "servingHours": "सकाळी ८ ते ११ आणि दुपारी ४ ते संध्याकाळी ७"
     },
     {
       "id": "desserts",
@@ -888,10 +888,10 @@
         {
           "name": "Sizzling Brownie",
           "marathi": "सिझलिंग ब्राउनी",
-          "description": "Warm brownie served with ice cream on a hot plate."
+          "description": "गरम तव्यावर आईस्क्रीमसोबत दिलेली ब्राउनी."
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     },
     {
       "id": "mocktails",
@@ -932,7 +932,7 @@
           "marathi": "क्रॅनबेरी सरप्राईज"
         }
       ],
-      "servingHours": "11 a.m.–11 p.m."
+      "servingHours": "सकाळी ११ ते रात्री ११"
     }
   ],
   "uncertainText": [
