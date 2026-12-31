@@ -8,7 +8,7 @@ Run `python -m http.server 4173 --directory dist` and open http://localhost:4173
 
 ## Content
 
-Full-screen owner-supplied hero video, with a clean, control-free hero and reduced-motion poster fallback. All 10 files from `website photos` appear in the gallery; `docs/photo-manifest.json` maps originals to optimized deployed assets. Gallery supports full-size viewing and keyboard navigation.
+Full-screen owner-supplied drone hero video, using the opening 00:00–00:30 of `Drone/DJI_0906.MOV`: a continuous pullback from the entrance to the full Gadhi and landscape. The web export is `dist/assets/hero-drone-30s.mp4` (1920×1080, 25 fps, H.264, silent, fast-start), with a matching `hero-drone-poster.webp`, a clean, control-free hero and reduced-motion poster fallback. All 10 files from `website photos` appear in the gallery; `docs/photo-manifest.json` maps originals to optimized deployed assets. Gallery supports full-size viewing and keyboard navigation.
 
 All 10 local menu images were inspected (8 unique pages). `docs/menu-data.json` records 129 original menu lines across 17 categories. Website includes 128 legible named entries across 9 browsing groups, English/Marathi search, six thali descriptions and printing. One unreadable regional line remains withheld pending its correct name. No prices or priced menu images appear on the website.
 
