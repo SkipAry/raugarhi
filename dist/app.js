@@ -76,7 +76,12 @@ form.elements.name.addEventListener('input', () => form.elements.name.setCustomV
 form.querySelector('button[type="submit"]').disabled = false;
 const video = document.querySelector('#hero-video');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const portraitHero = window.matchMedia('(max-width: 767px) and (orientation: portrait)');
+video.addEventListener('playing', () => video.classList.add('is-playing'), {once:true});
 async function startFilm() {
+  if (!video.hasAttribute('src')) {
+    video.src = portraitHero.matches ? video.dataset.portraitSrc : video.dataset.src;
+  }
   try { await video.play(); } catch { /* Keep the poster visible when autoplay is unavailable. */ }
 }
 // Data-saver and 2G visitors keep the poster; the film never downloads for them.
