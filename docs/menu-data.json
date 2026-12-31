@@ -1,23 +1,15 @@
 {
-  "title": "Rau Garhi owner-supplied menu transcription",
-  "transcribedOn": "2026-10-18",
-  "sourceDirectory": "menu",
+  "title": "Rau Garhi menu transcription",
   "notes": [
-    "All ten supplied image files visually inspected. Eight unique pages; two duplicate images.",
-    "No prices transcribed. Slash-separated variants retained as printed; not silently expanded.",
-    "English names transliterated or translated from readable Marathi; English printed on original preferred.",
-    "Regional spelling uncertainties recorded separately. Do not publish uncertain names without review."
+    "Reviewed all eleven pages of the supplied PDF. Page 1 here refers to the first PDF page.",
+    "Prices and GST notes are omitted. English names are translated or transliterated where English is not printed on the source."
   ],
-  "duplicateSources": {
-    "unnamed-extractpics.jpg": "1000376434.jpg",
-    "unnamed-extractpics.png": "1000376437.jpg"
-  },
   "categories": [
     {
       "id": "south-indian",
       "name": "South Indian Breakfast",
       "marathi": "साउथ इंडियन ब्रेकफास्ट",
-      "source": "1000376434.jpg",
+      "source": "PDF page 9",
       "items": [
         {
           "name": "Idli Sambar",
@@ -35,13 +27,14 @@
           "name": "Onion Uttapam",
           "marathi": "ऑनियन उत्तप्पा"
         }
-      ]
+      ],
+      "servingHours": "8–11 a.m. and 4–7 p.m."
     },
     {
       "id": "sandwiches",
       "name": "Sandwiches",
       "marathi": "सँडविचेस",
-      "source": "1000376434.jpg",
+      "source": "PDF page 9",
       "items": [
         {
           "name": "Bread Butter / Jam",
@@ -63,13 +56,14 @@
           "name": "Rau Special Sandwich",
           "marathi": "राऊ स्पेशल सँडविच"
         }
-      ]
+      ],
+      "servingHours": "8–11 a.m. and 4–7 p.m."
     },
     {
       "id": "hot-beverages",
       "name": "Hot Beverages",
       "marathi": "गरमा गरम पेय",
-      "source": "1000376434.jpg",
+      "source": "PDF page 9",
       "items": [
         {
           "name": "Tea",
@@ -95,13 +89,14 @@
           "name": "Coffee",
           "marathi": "कॉफी"
         }
-      ]
+      ],
+      "servingHours": "8 a.m.–11 p.m."
     },
     {
       "id": "cold-beverages",
       "name": "Cold Beverages & Milk",
       "marathi": "शीतपेय",
-      "source": "1000376434.jpg",
+      "source": "PDF page 9",
       "items": [
         {
           "name": "Plain Buttermilk",
@@ -131,13 +126,14 @@
           "name": "Hot Milk",
           "marathi": "गरम दूध"
         }
-      ]
+      ],
+      "servingHours": "8 a.m.–11 p.m."
     },
     {
       "id": "thalis",
       "name": "Rau Special Thalis",
       "marathi": "राऊ स्पेशल थाळी",
-      "source": "1000376437.jpg",
+      "source": "PDF page 2",
       "items": [
         {
           "name": "Rau Special Thali",
@@ -169,13 +165,14 @@
           "marathi": "राऊ स्पेशल पंजाबी थाळी",
           "description": "2 butter rotis, kaju paneer masala, dal tadka, veg Kolhapuri, jeera rice, basundi, buttermilk."
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "jain-breakfast",
       "name": "Jain Breakfast",
       "marathi": "जैन मेनू — उपहार",
-      "source": "1000376440.jpg",
+      "source": "PDF page 11",
       "items": [
         {
           "name": "Misal Pav",
@@ -207,7 +204,7 @@
       "id": "jain-meals",
       "name": "Jain Meals",
       "marathi": "जैन मेनू — जेवण",
-      "source": "1000376440.jpg",
+      "source": "PDF page 11",
       "items": [
         {
           "name": "Pithla",
@@ -291,7 +288,7 @@
       "id": "pizza",
       "name": "Pizza",
       "marathi": "पिझ्झा",
-      "source": "1000376443.jpg",
+      "source": "PDF page 8",
       "items": [
         {
           "name": "Farmer Pizza",
@@ -305,13 +302,14 @@
           "name": "Paneer Tikka Pizza",
           "marathi": "पनीर टिक्का पिझ्झा"
         }
-      ]
+      ],
+      "servingHours": "8–11 a.m. and 4–7 p.m."
     },
     {
       "id": "pasta",
       "name": "Pasta",
       "marathi": "पास्ता",
-      "source": "1000376443.jpg",
+      "source": "PDF page 8",
       "items": [
         {
           "name": "Alfredo Pasta",
@@ -325,13 +323,14 @@
           "name": "Pink Sauce Pasta",
           "marathi": "पिंक सॉस पास्ता"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
     },
     {
       "id": "breads",
       "name": "Breads & Bhakri",
       "marathi": "रोटीचे प्रकार",
-      "source": "1000376443.jpg",
+      "source": "PDF page 8",
       "items": [
         {
           "name": "Roti",
@@ -385,13 +384,14 @@
           "name": "Rice Bhakri",
           "marathi": "तांदळाची भाकरी"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "regional-vegetables",
       "name": "Regional Maharashtrian Bhajis",
       "marathi": "आवडीनुसार गावरान देशी भाज्या",
-      "source": "1000376446.jpg",
+      "source": "PDF page 3",
       "items": [
         {
           "name": "Bharla Masala Vanga",
@@ -403,8 +403,7 @@
         },
         {
           "name": "Bharit Vanga (Khandeshi)",
-          "marathi": "भरताचे वांगं (खान्देशी)",
-          "requiresOwnerReview": true
+          "marathi": "भरताचे वांगं (खान्देशी)"
         },
         {
           "name": "Akkha Masoor",
@@ -459,14 +458,12 @@
           "marathi": "आळूचे फदफदे"
         },
         {
-          "name": "Homestyle Varan with Tempering",
-          "marathi": "घरगुती वरण फोडणी",
-          "requiresOwnerReview": true
+          "name": "Aandhal Varan / Homestyle Tempered Varan",
+          "marathi": "आंधळ वरण / घरगुती वरण फोडणी"
         },
         {
-          "name": null,
-          "marathi": "शेंगवण्याचे चुटचुटे (सुधा)",
-          "requiresOwnerReview": true
+          "name": "Shengdanyache Chutchute",
+          "marathi": "शेंगदाण्याचे चुटचुटे"
         },
         {
           "name": "Matki Usal",
@@ -480,13 +477,14 @@
           "name": "Shevga Handi",
           "marathi": "शेवगा हंडी"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "chinese",
       "name": "Chinese Main Course",
       "marathi": "चायनीज मेन कोर्स",
-      "source": "1000376452.jpg",
+      "source": "PDF page 5",
       "items": [
         {
           "name": "Veg Hakka Noodles / Schezwan",
@@ -516,13 +514,14 @@
           "name": "Veg Manchurian Gravy",
           "marathi": "व्हेज मंच्युरिन ग्रेव्ही"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
     },
     {
       "id": "sizzlers",
       "name": "Sizzlers",
       "marathi": "सीजलर",
-      "source": "1000376452.jpg",
+      "source": "PDF page 5",
       "items": [
         {
           "name": "Rau Special Sizzler",
@@ -532,13 +531,14 @@
           "name": "Slow Boat of China",
           "marathi": "स्लो बोट ऑफ चायना"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–4 p.m. and 7–11 p.m."
     },
     {
       "id": "rice",
       "name": "Rice",
       "marathi": "भाताचे प्रकार",
-      "source": "1000376455.jpg",
+      "source": "PDF page 6",
       "items": [
         {
           "name": "Plain Rice",
@@ -576,13 +576,14 @@
           "name": "Varan Bhaat",
           "marathi": "वरण भात"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "dal",
       "name": "Dal",
       "marathi": "डाळीचे प्रकार",
-      "source": "1000376455.jpg",
+      "source": "PDF page 6",
       "items": [
         {
           "name": "Dal Fry",
@@ -600,13 +601,14 @@
           "name": "Dal Makhani",
           "marathi": "डाळ मखनी"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "soups",
       "name": "Soups",
       "marathi": "सुप",
-      "source": "1000376458.jpg",
+      "source": "PDF page 4",
       "items": [
         {
           "name": "Tomato Soup",
@@ -620,13 +622,14 @@
           "name": "Shevga Soup",
           "marathi": "शेवगा सुप"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     },
     {
       "id": "starters",
       "name": "Starters",
       "marathi": "स्टार्टर",
-      "source": "1000376458.jpg",
+      "source": "PDF page 4",
       "items": [
         {
           "name": "Masala Papad",
@@ -673,31 +676,271 @@
           "name": "Veg Manchurian Dry",
           "marathi": "व्हेज मंच्युरीजेन ड्राय"
         }
-      ]
+      ],
+      "servingHours": "11 a.m.–11 p.m."
+    },
+    {
+      "id": "punjabi",
+      "name": "Rau Special Punjabi Bhajis",
+      "marathi": "पंजाबी राऊ स्पेशल भाजी",
+      "source": "PDF page 1",
+      "items": [
+        {
+          "name": "Rau Special Veg",
+          "marathi": "राऊ स्पेशल व्हेज"
+        },
+        {
+          "name": "Paneer Khurchand",
+          "marathi": "पनीर खुरचंद"
+        },
+        {
+          "name": "Paneer Butter Masala",
+          "marathi": "पनीर बटर मसाला"
+        },
+        {
+          "name": "Paneer Angara Masala",
+          "marathi": "पनीर अंगारा मसाला"
+        },
+        {
+          "name": "Paneer Musallam",
+          "marathi": "पनीर मुसल्लम"
+        },
+        {
+          "name": "Paneer Pasanda",
+          "marathi": "पनीर पसंदा"
+        },
+        {
+          "name": "Methi Matar Malai",
+          "marathi": "मेथी मटर मलाई"
+        },
+        {
+          "name": "Kaju Maratha",
+          "marathi": "काजू मराठा"
+        },
+        {
+          "name": "Veg Jaipuri",
+          "marathi": "व्हेज जयपुरी"
+        },
+        {
+          "name": "Veg Patiala",
+          "marathi": "व्हेज पटियाला"
+        },
+        {
+          "name": "Paneer Rara Masala",
+          "marathi": "पनीर रारा मसाला"
+        },
+        {
+          "name": "Paneer Lababdar",
+          "marathi": "पनीर लबाबदार"
+        },
+        {
+          "name": "Kaju Paneer Masala",
+          "marathi": "काजू पनीर मसाला"
+        },
+        {
+          "name": "Veg Maratha",
+          "marathi": "व्हेज मराठा"
+        },
+        {
+          "name": "Lasuni Palak Paneer",
+          "marathi": "लसूणी पालक पनीर"
+        }
+      ],
+      "servingHours": "11 a.m.–11 p.m."
+    },
+    {
+      "id": "maharashtrian-snacks",
+      "name": "Maharashtrian Snacks",
+      "marathi": "महाराष्ट्रीयन उपहार",
+      "source": "PDF page 10",
+      "items": [
+        {
+          "name": "Ukadicha Modak",
+          "marathi": "उकडीचा मोदक"
+        },
+        {
+          "name": "Misal Pav",
+          "marathi": "मिसळ पाव",
+          "description": "Also available Jain."
+        },
+        {
+          "name": "Jhatka Misal",
+          "marathi": "झटका मिसळ"
+        },
+        {
+          "name": "Misal Puri",
+          "marathi": "मिसळ पुरी"
+        },
+        {
+          "name": "Fasting Misal",
+          "marathi": "उपवासाची मिसळ",
+          "description": "Available all day."
+        },
+        {
+          "name": "Thalipeeth",
+          "marathi": "थालीपीठ",
+          "description": "Available all day."
+        },
+        {
+          "name": "Butter Thalipeeth",
+          "marathi": "बटर थालीपीठ",
+          "description": "Available all day."
+        },
+        {
+          "name": "Ghavan",
+          "marathi": "घावण"
+        },
+        {
+          "name": "Dal Dhirde",
+          "marathi": "डाळीचे धिरडे"
+        },
+        {
+          "name": "Kurma Puri",
+          "marathi": "कुर्मा पुरी"
+        },
+        {
+          "name": "Shrikhand Basundi / Aamras Puri",
+          "marathi": "श्रीखंड बासुंदी / आमरस पुरी"
+        },
+        {
+          "name": "Puran Poli",
+          "marathi": "पुरण पोळी",
+          "description": "Available all day."
+        },
+        {
+          "name": "Khawa Poli",
+          "marathi": "खवा पोळी",
+          "description": "Available all day."
+        },
+        {
+          "name": "Kat Vada",
+          "marathi": "कट वडा"
+        },
+        {
+          "name": "Pav Bhaji",
+          "marathi": "पावभाजी",
+          "description": "Available all day."
+        },
+        {
+          "name": "Cheese Pav Bhaji",
+          "marathi": "चीज पावभाजी",
+          "description": "Available all day."
+        },
+        {
+          "name": "Alu Vadi",
+          "marathi": "आळू वडी",
+          "description": "Available all day."
+        },
+        {
+          "name": "Kothimbir Vadi",
+          "marathi": "कोथिंबीर वडी",
+          "description": "Available all day."
+        }
+      ],
+      "servingHours": "8–11 a.m. and 4–7 p.m."
+    },
+    {
+      "id": "desserts",
+      "name": "Sweets",
+      "marathi": "गोडधोड",
+      "source": "PDF page 7",
+      "items": [
+        {
+          "name": "Ukadicha Modak",
+          "marathi": "उकडीचा मोदक"
+        },
+        {
+          "name": "Puran Poli",
+          "marathi": "पुरण पोळी"
+        },
+        {
+          "name": "Khawa Poli",
+          "marathi": "खवा पोळी"
+        },
+        {
+          "name": "Aamras",
+          "marathi": "आमरस"
+        },
+        {
+          "name": "Khaparavarchi Puran Poli",
+          "marathi": "खापरावरची पुरण पोळी"
+        },
+        {
+          "name": "Shevayanchi Kheer",
+          "marathi": "शेवयांची खीर वाटी"
+        },
+        {
+          "name": "Moong Halwa",
+          "marathi": "मुगाचा हलवा वाटी"
+        },
+        {
+          "name": "Basundi",
+          "marathi": "बासुंदी वाटी"
+        },
+        {
+          "name": "Gajar Halwa (Seasonal)",
+          "marathi": "गाजर हलवा (सीझनल) वाटी"
+        },
+        {
+          "name": "Shrikhand",
+          "marathi": "श्रीखंड वाटी"
+        },
+        {
+          "name": "Sizzling Brownie",
+          "marathi": "सिझलिंग ब्राउनी",
+          "description": "Warm brownie served with ice cream on a hot plate."
+        }
+      ],
+      "servingHours": "11 a.m.–11 p.m."
+    },
+    {
+      "id": "mocktails",
+      "name": "Mocktails",
+      "marathi": "मॉकटेल",
+      "source": "PDF page 7",
+      "items": [
+        {
+          "name": "Virgin Mojito",
+          "marathi": "व्हर्जिन मोजीतो"
+        },
+        {
+          "name": "Blue Lagoon",
+          "marathi": "ब्लू लगून"
+        },
+        {
+          "name": "Guava Mary",
+          "marathi": "गावा मेरी"
+        },
+        {
+          "name": "Fruit Punch",
+          "marathi": "फ्रूट पंच"
+        },
+        {
+          "name": "Virgin Piña Colada",
+          "marathi": "व्हर्जिन पिनाकोलाडा"
+        },
+        {
+          "name": "Kiwi Pineapple Punch",
+          "marathi": "किवी पाईनॅपल पंच"
+        },
+        {
+          "name": "Pink Lady",
+          "marathi": "पिंक लेडी"
+        },
+        {
+          "name": "Cranberry Surprise",
+          "marathi": "क्रॅनबेरी सरप्राईज"
+        }
+      ],
+      "servingHours": "11 a.m.–11 p.m."
     }
   ],
   "uncertainText": [
     {
-      "source": "1000376446.jpg",
-      "item": "Homestyle Varan with Tempering",
-      "note": "First variant before slash resembles आंधळ वरण; retain only clearly readable घरगुती वरण फोडणी in public menu until owner confirms.",
-      "visible": "आंधळ वरण / घरगुती वरण फोडणी"
-    },
-    {
-      "source": "1000376446.jpg",
-      "item": "Shevgyachya Shenga Chutpute",
-      "note": "Whole line regional name difficult to read; provisional transcription only. Exclude this item from public menu pending confirmation.",
-      "visible": "शेंगवण्याचे चुटचुटे (सुधा)"
-    },
-    {
-      "source": "1000376458.jpg",
-      "item": "Lati Vadi",
-      "note": "Readable Marathi लाटीवडी; English is transliteration, regional preparation not independently established."
-    },
-    {
-      "source": "1000376446.jpg",
-      "item": "Bharit Vanga (Khandeshi)",
-      "note": "Marathi appears भरताचे वांगं (खान्देशी); English transliteration approximate; no ingredient description inferred."
+      "source": "PDF page 3",
+      "item": "Shengdanyache Chutchute",
+      "note": "Dish name is legible. The parenthetical qualifier is unclear and has been omitted."
     }
-  ]
+  ],
+  "source": "26- july-Menu final_compressed.pdf"
 }
