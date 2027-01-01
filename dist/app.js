@@ -19,18 +19,22 @@ document.addEventListener('keydown', event => {
     nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.focus();
   }
 });
-// Keep the hero and footer uncluttered (the footer has Back to top and its own call to action);
-// show the fixed enquiry link only between them.
+// Keep the fixed enquiry link clear of phone menus, media and booking controls.
 const floatingContact = document.querySelector('.floating-contact');
 if ('IntersectionObserver' in window) {
+  const phone = window.matchMedia('(max-width: 740px)');
+  const phoneSections = new Set(document.querySelectorAll('#menu, #reels, #gallery, #reserve, #visit'));
+  const visibleSections = new Set();
+  const updateContact = () => {
+    floatingContact.hidden = [...visibleSections].some(section => !phoneSections.has(section) || phone.matches);
+  };
   floatingContact.hidden = true;
-  const coveringSections = new Set();
   const contactObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => entry.isIntersecting ? coveringSections.add(entry.target) : coveringSections.delete(entry.target));
-    floatingContact.hidden = coveringSections.size > 0;
+    entries.forEach(entry => entry.isIntersecting ? visibleSections.add(entry.target) : visibleSections.delete(entry.target));
+    updateContact();
   }, {threshold:0});
-  contactObserver.observe(document.querySelector('.hero'));
-  contactObserver.observe(document.querySelector('footer'));
+  [document.querySelector('.hero'), document.querySelector('footer'), ...phoneSections].forEach(section => contactObserver.observe(section));
+  phone.addEventListener('change', updateContact);
 }
 
 const form = document.querySelector('#reservation-form');

@@ -74,6 +74,56 @@ dialog{overscroll-behavior:contain}
 .reel-hint{display:none;gap:12px;align-items:center;margin-bottom:20px}
 .reel-track{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px) / 3);gap:24px;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--maroon) var(--cream);list-style:none;margin:0;padding:4px 0 0}.reel-card{min-width:0;scroll-snap-align:start}.reel-video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:var(--deep);border:1px solid var(--line)}
 @media(max-width:740px){.reel-track{grid-auto-columns:88%;gap:16px;padding-bottom:16px}.reel-hint{display:flex}.reels-section .section-intro{margin-bottom:28px}}
+
+.hero-quick-links,.menu-swipe-hint{display:none}
+.visit-map>.line-link{margin:0 0 16px}
+@media(max-width:1100px){
+  .site-header nav{
+    max-height:calc(100svh - 100px);
+    max-height:calc(100dvh - 100px);
+    overflow-y:auto;
+    overscroll-behavior-y:contain;
+  }
+}
+@media screen and (max-width:740px){
+  .site-header nav{
+    max-height:calc(100svh - 88px);
+    max-height:calc(100dvh - 88px);
+    padding-bottom:max(24px,env(safe-area-inset-bottom));
+  }
+  .nav-toggle{
+    min-height:44px;
+    padding:7px 11px;
+    border:1px solid #fbf6ec65;
+    background:#21150bbf;
+  }
+  .brand{filter:drop-shadow(0 1px 3px #1c130cc9)}
+  .hero{padding-block:153px max(36px,6svh)}
+  .hero-bottom{margin-top:20px}
+  .hero-quick-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .hero-quick-links .button{justify-content:center;min-height:46px;padding:10px 14px}
+  .hero-quick-links .hero-reserve{border-color:#fbf6ec99;background:#21150bbf}
+  .menu-tabs{overscroll-behavior-x:contain}
+  .menu-tabs button{min-height:68px;padding-top:10px}
+  .menu-tabs:not([hidden])+.menu-swipe-hint{display:flex;align-items:center;gap:7px;margin-top:8px;color:var(--muted)}
+  .menu-panel{padding-top:20px}
+  .menu-dish{overflow-wrap:anywhere}
+  .reservation-phone{min-height:44px}
+  #reservation-form button[type="submit"]{gap:10px;padding-inline:14px}
+  #reservation-form :is(input,select,textarea){
+    min-height:48px;
+    padding:10px 12px;
+    border:1px solid var(--line);
+    border-radius:0;
+    background:var(--paper);
+  }
+  #reservation-form input:is([type="date"],[type="time"]){text-align:start}
+  .visit-map iframe{height:clamp(220px,66vw,310px)}
+  footer{padding-bottom:max(46px,calc(20px + env(safe-area-inset-bottom)))}
+}
+@media screen and (max-width:740px) and (max-height:460px){
+  .hero{padding-block:138px 28px}
+}
 @media print{@page{margin:15mm}body{background:white!important;color:#241b15!important}.skip,.site-header,footer,.hero,.heritage-ticker,.welcome,.history,.wada-section,.photo-album,.memory-banner,.reservation,.visit,.floating-contact,.scroll-progress,dialog,.section-intro,.menu-note,.menu-search-row,.menu-tabs,.print-menu,#menu-empty{display:none!important}.menu-section{display:block!important;padding:0!important;background:white!important}.menu-card{padding:20px 25px;outline:none;border:1px solid #71301f}.menu-card-header{padding-bottom:18px}.menu-script{display:block}.menu-panel,.menu-panel[hidden],.menu-subcategory,.menu-subcategory[hidden],.menu-dish,.menu-dish[hidden]{display:block!important}.menu-panel{padding:16px 0 0;break-inside:auto}.menu-subcategory+.menu-subcategory{margin-top:18px}.menu-subcategory h4{margin-top:12px;break-after:avoid}.dish-list{grid-template-columns:1fr 1fr;gap:0 25px}.menu-dish{padding:9px 0;break-inside:avoid}.menu-dish>p{margin-top:7px}.menu-card-footer{margin-top:20px;padding-top:12px}.js-motion .reveal{opacity:1;transform:none}}
 
 @media print{.reels-section{display:none!important}}
