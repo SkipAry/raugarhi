@@ -179,6 +179,26 @@ menuSearch.addEventListener('input', () => {
 });
 // Photo album: every supplied image can be inspected at full size.
 const photoCards = [...document.querySelectorAll('[data-gallery-index]')];
+const galleryGrid = document.querySelector('#gallery-photos');
+const galleryToggle = document.querySelector('.gallery-toggle');
+galleryGrid.dataset.expanded = 'false';
+galleryToggle.hidden = false;
+galleryToggle.addEventListener('click', () => {
+  const expanded = galleryToggle.getAttribute('aria-expanded') !== 'true';
+  galleryToggle.setAttribute('aria-expanded', String(expanded));
+  galleryGrid.dataset.expanded = String(expanded);
+  galleryToggle.textContent = expanded ? 'Show fewer photos' : `Show all ${photoCards.length} photos`;
+  if (!expanded) galleryToggle.scrollIntoView({block:'nearest'});
+});
+
+const mapPreview = document.querySelector('.visit-map-preview');
+mapPreview.hidden = false;
+mapPreview.addEventListener('toggle', () => {
+  if (!mapPreview.open) return;
+  const map = mapPreview.querySelector('iframe');
+  if (!map.hasAttribute('src')) map.src = map.dataset.src;
+});
+
 const photoDialog = document.querySelector('#photo-lightbox');
 let currentPhoto = 0;
 function showPhoto(index) {

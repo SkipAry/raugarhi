@@ -50,3 +50,10 @@ h2{font-size:clamp(2.125rem,3.4vw,3.5rem);line-height:1.18}h3{font-size:1.75rem;
   .section-intro h2[lang="mr"],.album-heading h2[lang="mr"],.reservation-copy h2[lang="mr"]{line-height:1.4}
   .menu-swipe-hint{font-size:.875rem;line-height:1.55}
 }
+
+@media screen {
+  .history-story>p:not(.history-opening):not(.story-credit),.history-chapter p,
+  .welcome-copy>p:not(.marathi-kicker),.section-intro>p:not(.eyebrow),
+  .album-heading>p,.reservation-copy>p,.visit-heading>p{line-height:1.65}
+  .menu-dish>p[lang="mr"]{line-height:1.65}
+}
