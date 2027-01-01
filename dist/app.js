@@ -79,32 +79,55 @@ form.elements.name.addEventListener('input', () => form.elements.name.setCustomV
 // Only enable submission once the WhatsApp handler is attached.
 form.querySelector('button[type="submit"]').disabled = false;
 const video = document.querySelector('#hero-video');
+const hero = video.closest('.hero');
+const heroPoster = hero.querySelector('.hero-media img');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const portraitHero = window.matchMedia('(max-width: 767px) and (orientation: portrait)');
-video.addEventListener('playing', () => video.classList.add('is-playing'), {once:true});
-async function startFilm() {
+const saveData = Boolean(navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType)));
+let heroInView = false;
+let heroReady = false;
+
+function syncHeroFilm() {
+  const canPlay = heroReady && heroInView && !document.hidden && !reducedMotion.matches && !saveData;
+  if (!canPlay) {
+    if (!video.paused) video.pause();
+    return;
+  }
   if (!video.hasAttribute('src')) {
     video.src = portraitHero.matches ? video.dataset.portraitSrc : video.dataset.src;
   }
+  // Explicitly restart at the end, including on WebKit.
   if (video.ended) video.currentTime = 0;
-  try { await video.play(); } catch { /* Keep the poster visible when autoplay is unavailable. */ }
+  if (video.paused) video.play().catch(() => { /* Keep the poster when autoplay is unavailable. */ });
 }
-// Data-saver and 2G visitors keep the poster; the film never downloads for them.
-const saveData = Boolean(navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType)));
-const filmAllowed = () => !reducedMotion.matches && !saveData;
-// WebKit can rewind a native loop and leave it paused. Restart playback explicitly.
-video.addEventListener('ended', () => {
-  if (!document.hidden && filmAllowed()) startFilm();
+
+video.addEventListener('playing', () => video.classList.add('is-playing'), {once:true});
+video.addEventListener('ended', syncHeroFilm);
+reducedMotion.addEventListener('change', syncHeroFilm);
+document.addEventListener('visibilitychange', syncHeroFilm);
+if ('IntersectionObserver' in window) {
+  const heroObserver = new IntersectionObserver(([entry]) => {
+    heroInView = entry.isIntersecting && entry.intersectionRatio >= .25;
+    syncHeroFilm();
+  }, {threshold:.25});
+  heroObserver.observe(hero);
+} else {
+  function checkHeroVisibility() {
+    const bounds = hero.getBoundingClientRect();
+    heroInView = bounds.bottom > 0 && bounds.top < window.innerHeight;
+    syncHeroFilm();
+  }
+  checkHeroVisibility();
+  window.addEventListener('scroll', checkHeroVisibility, {passive:true});
+}
+
+// Give the hero image and headline a chance to paint before requesting video.
+Promise.allSettled([heroPoster.decode(), document.fonts.ready]).then(() => {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    heroReady = true;
+    syncHeroFilm();
+  }));
 });
-reducedMotion.addEventListener('change', event => {
-  if (event.matches) video.pause(); else if (!document.hidden && filmAllowed()) startFilm();
-});
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden) video.pause(); else if (filmAllowed()) startFilm();
-});
-// Start the film once the page has loaded, so text, fonts and images get the connection first.
-function startFilmWhenLoaded() { if (filmAllowed()) { video.muted = true; startFilm(); } }
-if (document.readyState === 'complete') startFilmWhenLoaded(); else window.addEventListener('load', startFilmWhenLoaded, {once:true});
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 const menuTabs = [...document.querySelectorAll('[role="tab"]')];
@@ -200,6 +223,20 @@ updateProgress();
 
 // Reels use native scrolling and controls; only the chosen film loads and plays.
 const reelVideos = [...document.querySelectorAll('.reel-video')];
+function loadReelPoster(reel) {
+  reel.poster = reel.dataset.poster;
+}
+if ('IntersectionObserver' in window) {
+  const posterObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    loadReelPoster(entry.target);
+    posterObserver.unobserve(entry.target);
+  }), {rootMargin:'240px 0px'});
+  reelVideos.forEach(reel => posterObserver.observe(reel));
+} else {
+  reelVideos.forEach(loadReelPoster);
+}
+
 reelVideos.forEach(video => video.addEventListener('play', () => {
   reelVideos.forEach(other => {if (other !== video) other.pause();});
 }));
