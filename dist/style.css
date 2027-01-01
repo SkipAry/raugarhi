@@ -156,6 +156,12 @@ dialog{overscroll-behavior:contain}
   .visit-links h3{margin-top:0}
   .visit-links p{margin-top:6px}
 }
+@media screen and (min-width:741px){
+  .reels-section .section-intro{margin-inline:auto;text-align:center}
+  .reels-section .section-intro>h2,
+  .reels-section .section-intro>p:not(.eyebrow),
+  .reel-track{margin-inline:auto}
+}
 @media screen and (max-width:900px){
   .visit-links{grid-template-columns:1fr}
 }
